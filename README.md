@@ -95,6 +95,7 @@ Charge customers for tokens, credits or outcomes. These meter usage for invoicin
 - [Artificial Analysis](https://artificialanalysis.ai) - Independent comparison of model quality, price and speed across providers.
 - [European LLM Price Index](https://standardcompute.com/european-llm-price-index) - Per-provider input and output prices per million tokens for 20 models, with European endpoints marked and the cheapest European option where one exists; not every model has a European rate yet, and a JSON download is included.
 - [LiteLLM model prices](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) - Community-maintained JSON of per-token prices for many models, used by several tools above.
+- [LLM API Price and Carbon Index](https://somaai.earth/ai-footprint/llm-price-index) - Monthly list prices per million tokens for 49 models from Anthropic, OpenAI, Google and Mistral, with an estimated CO2e per million tokens next to each and a history CSV. Carbon figures are estimates by model class, not measurements. *(SOMA AI)*
 - [OpenAI pricing](https://developers.openai.com/api/docs/pricing) - Official OpenAI API prices.
 - [tokencost](https://github.com/AgentOps-AI/tokencost) - Python library that estimates the cost of a prompt and completion for 400+ models.
 
